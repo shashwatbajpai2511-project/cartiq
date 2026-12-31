@@ -1,6 +1,6 @@
 const express = require('express');
-const prisma = require('../lib/prisma');
-const { requireAuth, requireAdmin } = require('../middleware/auth');
+const prisma = require('../lib/prismaClient');
+const { requireAuth, requireAdmin } = require('../middleware/authMiddleware');
 const router = express.Router();
 router.get('/', async (req, res, next) => {
   try {
