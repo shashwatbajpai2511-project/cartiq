@@ -1,8 +1,8 @@
 const express = require('express');
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
-const prisma = require('../lib/prisma');
-const { requireAuth } = require('../middleware/auth');
+const prisma = require('../lib/prismaClient');
+const { requireAuth } = require('../middleware/authMiddleware');
 const router = express.Router();
 function publicUser(user) {
   return { id: user.id, name: user.name, email: user.email, role: user.role };
